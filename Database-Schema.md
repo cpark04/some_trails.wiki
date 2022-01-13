@@ -10,3 +10,28 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+### `trails`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `trail_name`  | string    | not null, indexed              |
+| `description` | string    | not null                       |
+| `location`    | string    | not null                       |
+| `difficulty`  | string    | not null                       |
+| `park_id`     | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* index on `trail_name`
+* `park_id` references `parks`
+* `belongs to park`
+
+### `parks`
+
+
+
+
