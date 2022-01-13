@@ -32,3 +32,5 @@
 
 * Users can search for parks and trails
 * Users can search based on filters.
+
+##  7. Production README (0.5 days)
