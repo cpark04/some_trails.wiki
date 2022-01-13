@@ -1,15 +1,9 @@
 # MVP List
 
-***
 
 ##  1. Hosting on Heroku (1 day)
 
-***
-
-
 ##  2. User Authentication (2 days)
-
-***
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
@@ -17,15 +11,11 @@
 
 ##  3. Parks (3 days)
 
-***
-
 * Users can browse a map of the park and the trails that are in it
 * Users can look at photos of the park
 * Users can sort through all the trails in the park
 
 ##  4. Trails (3 days)
-
-***
 
 * Users can look at a map of the trail
 * Users can look at photos of the trail
@@ -34,15 +24,11 @@
 
 ##  5. Comments, Photos, Rating (3 days)
 
-***
-
 * Users can leave comments/reviews for each of the trails
 * Users can add photos to each of the trails
 * Users can rate each of the trails
 
 ##  6. Search for Trails (2 days)
-
-***
 
 * Users can search for parks and trails
 * Users can search based on filters.
