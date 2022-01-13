@@ -2,12 +2,12 @@
 
 ***
 
-# 1. Hosting on Heroku (1 day)
+##  1. Hosting on Heroku (1 day)
 
 ***
 
 
-# 2. User Authentication (2 days)
+##  2. User Authentication (2 days)
 
 ***
 
