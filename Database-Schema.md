@@ -46,7 +46,7 @@
 * index on `park_name`
 * `has_many trails`
 
-### 'reviews'
+### `reviews`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
