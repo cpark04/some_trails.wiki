@@ -1,1 +1,25 @@
-a
+# Backend Routes
+## HTML
+* `GET /`-`StaticPagesController#root`
+
+## API EndPoints
+### `users`
+* `GET /api/users` - returns user's favorited trails and reviews
+* `POST /api/users` - sign up
+
+### `session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
+### `parks`
+* `GET /api/parks` - returns a list of parks
+* `GET /api/parks/:id` - shows one specific park of a `:id`
+
+### `trails`
+* `GET /api/trails` - returns a list of trails
+* `GET /api/trails/:id` - shows one specific trail of a `:id`
+
+### `reviews`
+* `POST /api/trails/:id/reviews` - creates a new review for a specific trail
+* `PATCH /api/trails/:id/reviews/:id` - edits a review for a specific trail
+* `DELETE /api/trails/:id/reviews/:id` - deletes a review for a specific trail
