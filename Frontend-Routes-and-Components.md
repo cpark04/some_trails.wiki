@@ -1,1 +1,20 @@
-a
+* `/`
+  + `HomePage`
+* `/login`
+  + `SessionForm`
+* `/signup`
+  + `SessionForm`
+* `/park/:parkId`
+  + `ParkComponent`
+  + `TrailIndex`
+    * `TrailIndexItem`
+* `/trail/:TrailId`
+  + `TrailComponent`
+    * `ReviewForm`
+    * `ReviewIndex`
+      + `ReviewIndexItem` 
+* `/users/:id`
+  + `ProfileComponent`
+* `/users/:id/review`
+  + `ReviewIndex`
+    * `ReviewIndexItem` 
