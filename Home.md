@@ -1,5 +1,6 @@
 Welcome to the some_trails wiki!
 
+[Live Link](#)
 
 # SomeTrails Design Documents
 
