@@ -27,7 +27,7 @@
 * Users can leave comments/reviews for each of the trails
 * Users can add photos to each of the trails
 * Users can rate each of the trails
-* Comments will be CRUD
+* Comments will be able to be created, read, updated and deleted.
 
 ##  6. Search for Trails (2/3/2022, 2 days)
 
