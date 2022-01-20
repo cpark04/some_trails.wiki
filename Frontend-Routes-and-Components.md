@@ -8,7 +8,7 @@
   + `ParkComponent`
   + `TrailIndex`
     * `TrailIndexItem`
-* `/trail/:TrailId`
+* `/trail/:trailId`
   + `TrailComponent`
     * `ReviewForm`
     * `ReviewIndex`
