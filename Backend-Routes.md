@@ -4,7 +4,7 @@
 
 ## API EndPoints
 ### `users`
-* `GET /api/users` - returns user's favorited trails and reviews
+* `GET /api/users/:user_id` - returns user's favorited trails and reviews
 * `POST /api/users` - sign up
 
 ### `session`
