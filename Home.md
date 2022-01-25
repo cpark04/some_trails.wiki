@@ -6,7 +6,7 @@ Welcome to the some_trails wiki!
 
 ***
 
-[Live Link](#)
+[Live Link](https://some-trails.herokuapp.com/#/)
 * [MVP List](https://github.com/cpark04/some_trails/wiki/MVP-List)
 * [Database Schema](https://github.com/cpark04/some_trails/wiki/Database-Schema)
 * [Sample State](https://github.com/cpark04/some_trails/wiki/Sample-State)
