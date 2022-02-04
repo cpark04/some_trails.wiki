@@ -7,13 +7,13 @@
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't leave reviews or like trails without logging in first.
+* Users can't view trails and leave reviews without signing in first.
 
 ##  3. Parks (1/26/2022, 3 days)
 
-* Users can browse a map of the park and the trails that are in it
-* Users can look at photos of the park
-* Users can sort through all the trails in the park
+* Users can get information of the park and index through all the trails within the park.
+* Users can look up information about park hours, acreage, contact info and relevant websites.
+* Users can go through slides of trails.
 
 ##  4. Trails (1/29/2022, 3 days)
 
